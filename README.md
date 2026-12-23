@@ -33,7 +33,7 @@ For the version of m6Aiso designed for the RNA004 kit, please refer to: https://
 m6Aiso requires [Python version 3.7 or higher](https://www.python.org). To install the latest release with PyPI (recommended) run
 
 ```sh
-$ pip install m6Aiso
+$ git clone https://github.com/SYSU-Wang-LAB/m6Aiso.git
 ```
 
 ## Data preparation
