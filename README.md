@@ -53,10 +53,10 @@ m6Aiso relies on the output from Nanopolish eventalign function, which segments 
 After running nanopolish eventalign, you can extract features (including the mean, standard deviation and dwell time) for the 5-mers at DRACH sites, as well as the features from one-base-pair flanking the DRACH sites using 'm6Aiso current_signal_abstract_for_m6A_pred':
 
 ```
-    python -m m6Aiso current_signal_abstract_for_m6A_pred 
-                            --nanopolish_result <out.tsv.gzip>
-                            --number <the number of each batchs>
-                            --out_dir /path/to/output
+    python current_signal_abstract_for_m6A_pred.py 
+            --nanopolish_result <out.tsv.gzip>
+            --number <the number of each batchs>
+            --out_dir /path/to/output
 ```
 
 The output files are stored in ``/path/to/output``:
@@ -67,9 +67,9 @@ The output files are stored in ``/path/to/output``:
 In this step, you can predict the modification probability at each DRACH site for each read based on the features obtained from last step and m6Aiso model. Please run:
 
 ```
-    python -m m6Aiso molecular_m6A_predication 
-                            --using_signal_filename <signal.tsv>
-                            --predict_result_filename <molecular_m6A_prob.txt>
+    python molecular_m6A_predication.py
+            --using_signal_filename <signal.tsv>
+            --predict_result_filename <molecular_m6A_prob.txt>
 ```
 
 The double cutoffs 0.9 and 0.1 are recommended. A sites within a read is considered as modified if its predicted modification probability exceeds 0.9, and it is considered as unmodified if the predicted modification probability is below 0.1.
