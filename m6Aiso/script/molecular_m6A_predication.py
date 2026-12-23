@@ -10,7 +10,7 @@ sys.path.insert(0, str(PACKAGE.parent))
 
 
 def args_make(parser):
-    parser.add_argument('--model_path', default=str(PACKAGE / 'module/semi_model_7mer.times_over.epoch_0.pt'))
+    parser.add_argument('--model_path', default=str(PACKAGE / 'module/model_read_0_12.pt'))
     parser.add_argument('--model_type', choices=('1d', '2d'), default='2d')
     parser.add_argument('--using_signal_filename', required=True)
     parser.add_argument('--predict_result_filename', required=True)
